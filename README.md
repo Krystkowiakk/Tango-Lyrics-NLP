@@ -1,59 +1,94 @@
-# Argentinian Tango Lyrics: Sentiment & Topics NLP
-###### METIS Data Science and Machine Learning Bootcamp 2022 by Krystian Krystkowiak
-###### project/month(5/7) focus: NATURAL LANGUAGE PROCESSING
-#### Code - cleanning [GitHub](https://github.com/Krystkowiakk/Argentinian-Tango-Lyrics-Sentiment-Topics-NLP/blob/main/1.%20Krystkowiak_Krystian_Project_5_Argentinian%20Tango%20Lyrics%20Sentiment%20%26%20Topics%20NLP%20-%20cleaning.ipynb)
-#### Code - NLP [GitHub](https://github.com/Krystkowiakk/Argentinian-Tango-Lyrics-Sentiment-Topics-NLP/blob/main/2.%20Krystkowiak_Krystian_Project_5_Argentinian%20Tango%20Lyrics%20Sentiment%20%26%20Topics%20NLP%20-%20NLP.ipynb)
-#### Presentation [GitHub](https://github.com/Krystkowiakk/Argentinian-Tango-Lyrics-Sentiment-Topics-NLP/blob/main/Project%20Presentation/Krystkowiak_Krystian_Project_5_Argentinian%20Tango%20Lyrics%20Sentiment%20%26%20Topics%20NLP.pdf)
-#### Dashboard [Tableau](https://public.tableau.com/views/tango/Dashboard1?:language=en-GB&publish=yes&:display_count=n&:origin=viz_share_link)
+# Tango lyrics NLP
 
-ABSTRACT
+![A cartoon tango orchestra with a singer in a red dress](cover.jpg)
 
-- Processed 2,400 tango lyrics in Spanish using natural language processing (NLP) techniques, including CountVectorizer and Latent Semantic Analysis, to perform sentiment analysis and distinguish main topics. Tested different models (LSA, NMF, LDA) and used K Means clustering to extract and visualise topical features in an interactive Tableau dashboard.
-- The goal of this project was to perform an analysis of topics used by various Golden Age tango poets, in order to help modern orchestras imitate them. The exploration is also useful for other tango proffesionals (music collectors, dj's, dance teachers) and private enthusiasts. The project used a dataset of lyrics from www.el-recodo.com, which was a powerful source of information about Argentinian Tango music for both professionals and hobbyists. After initial cleaning, the Spanish texts were pre-processed to distinguish the topics. The project tested and tuned multiple models, and ultimately decided to use Latent Dirichlet Allocation (LDA). Exploratory Data Analysis was performed and an interactive dashboard was built using Tableau to visualize and communicate the results.
+**What do tango lyrics talk about, and how did that change? Eleven themes run through 3,193 tangos, valses and
+milongas from 1905 to 1959, from heartbreak and the old barrio to men, women and money. Lunfardo, the slang of
+Buenos Aires, is a way of speaking rather than a theme: it is most common in songs about men, women and money, it
+faded by the 1940s and partly came back in the 1950s, and a few singers, such as Julio Sosa and Echagüe, used far
+more of it.**
 
-DESIGN
+Metis project 5 of 7 · natural language processing · pandas, scikit-learn, NLTK, matplotlib
 
-The Golden Age of Tango Music was 1935-1955, when many of the finest poets from Argentina and Uruguay wrote Tango lyrics. The form quickly became one of the richest in popular culture.  As the lyrics improved in quality, great singers also emerged and dominated the Tango scene, particularly with the advent of radio and sound film. However, towards the end of the 60s, Tango lost popularity to rock'n roll and pop music.
+## The question
 
-In 2022, Tango as a dance is back! We can observe a rise of young orchestras in the last 15 years, many of whom are creating new songs to keep Tango music alive. Analysis of topics used by Golden Age poets can help modern orchestras imitate them and keep the spirit of particular orchestras or periods. Such exploration is also useful for tango specialists and enthusiasts.
+Tango lyrics are known for heartbreak, the barrio and Buenos Aires slang. What do they really talk about, and in
+what proportions? How did that change from the first recordings to the 1950s? Where does lunfardo appear?
+Did the orchestras and singers whose recordings are still played at milongas sing about different things? And which
+words mark each era and each lyricist?
 
-DATA
+## Data and method
 
-I used a dataset from www.el-recodo.com, which is a powerful source of information about Argentinian Tango music for both professionals and hobbyists. The dataset was scraped and initially cleaned by gefero, who shared it on GitHub: https://github.com/gefero/tango_scrap.
+| | |
+|---|---|
+| Data | El Recodo, a tango discography: a scrape of 13,300 recording pages, with the orchestra, singer, lyricist and date of each recording and the lyrics of 6,811. Todo Tango, a tango encyclopedia: 4,909 tangos, valses and milongas with lyrics, the lyricist and often the year. Both shared on GitHub by gefero in 2019 |
+| Songs | recordings with the same lyrics are one song. A Todo Tango song with the same title and genre and at least 30% of the same words is the same song. 3,193 songs up to 1959: 2,669 from El Recodo and 524 that only Todo Tango has |
+| Dates | the earliest of the Todo Tango year and the first recording with a singer |
+| Lunfardo | the words the Spanish Wiktionary marks as lunfardo (319, those whose first sense is the lunfardo one), with the head word of each definition, such as dinero for vento (136 of them) |
+| Words | lower case, accents ignored, without function words and the forms of the commonest verbs, and cut to stems by NLTK's Snowball stemmer; words in at least 8 songs and at most 40% of them, weighted by TF-IDF. For the themes, a lunfardo word with a Wiktionary meaning counts under it, so it joins the theme of what it means |
+| Themes | non-negative matrix factorization (NMF). Eleven themes: the most stable number from six up, across ten random starts. Each theme is checked again in 44 other settings of the number of themes and the vocabulary |
+| Orchestras and singers | 3,652 recordings with a singer from 1935 to 1959, each with its song's mix of themes and its lunfardo. Gaps from the average count only when random sets of recordings of the same size reach them less than 5 times in 100 |
+| Marking words | weighted log-odds ratios with an informative Dirichlet prior (Monroe, Colaresi and Quinn, 2008), for each period and for each lyricist with at least 30 songs, with words as written |
+| Lyrics | copyrighted, so they are not in this repository; the notebook shows only statistics, single words and song titles |
 
-I focused on the period 1920-1960 to include all songs considered as traditional tango. The dataset includes tangos, valses, and milongas, all styles created by the same orchestras and played under similar circumstances.
+## Results
 
-It contains over 2400 songs in Spanish with an average of 120 words. My focus was on the lyrics (subject of NLP), author, orchestra, singer, and year.
+![Eleven themes: their share of all lyrics, and their top words](figures/themes.png)
 
-ALGORITHMS
+- **Eleven themes.** The largest are men, women and money (13.9% of all lyrics) and heartbreak (12.5%). Then come
+  pleading for love, dreams and romance, night and sky, the old barrio, kisses, farewell and absence, song and
+  guitar, the tango and its bandoneón, and the dance. Ten of them come back, with 5 of their 10 top words, in at
+  least 91% of the other settings; night and sky comes back in 55%.
+- **Lunfardo gathers in a few themes.** Songs about men, women and money use 6.5 lunfardo words per 1,000, three
+  times the average, and still the most, 5.7, in a model fitted without any lunfardo word. The dance, the barrio and
+  the tango itself come next; farewells, kisses and the night sky use the least.
+- **Lunfardo faded and partly came back:** 4.6 words per 1,000 up to 1929, 0.6 in the 1940s and 1.6 in the 1950s.
+  29% of the songs up to 1929 use at least one Wiktionary lunfardo word, and 5% in the 1940s. Songs about men,
+  women and money follow the same curve: 20% of the lyrics up to 1929, 8% in the 1940s and 15% in the 1950s.
+- **The 1940s turned to farewells.** Farewells grow from 3% of the lyrics before 1930 to 12% in the 1940s, and the
+  words of the decade are tango, voice, farewell, grey, shadow and hope. The 1950s turn to pleading for love, at
+  15%, and to drink: alcohol, curda, copa.
+- **Each genre has its themes.** Dreams and romance make up 22% of the lyrics of valses and 4% of those of
+  milongas. Milongas sing of the dance (20%), of men, women and money (19%) and of the barrio (13%).
+- **A few singers stand out more than any orchestra.** Echagüe, Julio Sosa and Mario Bustos sang 15 to 19 points
+  more about men, women and money than the average; Raúl Iriarte and Oscar Serpa 12 to 14 points more farewells.
+  Julio Sosa's songs use 5.7 lunfardo words per 1,000 and Echagüe's 3.9, against 1.5 for all recordings from 1935
+  to 1959. Among orchestras, Caló's and Fresedo's singers sang 7 points more farewells.
+- **Each lyricist has his own words:** Manzi's murmurs, clouds and the south, Cátulo Castillo's mist and grey,
+  Celedonio Flores's lunfardo, and Discépolo's horror and death.
 
-- Filtering and cleaning data, removing capital letters and punctuation, extracting features.
-- nltk and spacy were used for removing stopwords and Spanish lemmatization.
-- Different models were tested for Dimensionality Reduction and Clustering (LSA, NMF, LDA)
-- K-Means clustering and silhouette coefficient suggested 3 topics as optimal.
-- PyPI module was used for Spanish sentiment analysis.
-- Final EDA was performed on the results of Latent Dirichlet Allocation (LDA). 3 topics were distinguished:
+![Lunfardo words per 1,000 words, by theme](figures/lunfardo-by-theme.png)
 
-Topic 1: LIFE CHOICES
-give, say, life, man, today, old, poor, power, always, time
+![How each singer's songs differ from the average](figures/singers.png)
 
-Topic 2: DRAMATIC LOVE
-love, heart, life, pain, power, soul, cry, return, eye, night  
+## Files
 
-Topic 3: BARRIO MUSIC
-tango, love, heart, night, singing, old, neighborhood, flower, song, beautiful
+- [analysis.ipynb](analysis.ipynb): the analysis, with its outputs
+- [get_data.py](get_data.py): downloads the three sources and checks the two scrapes, standard library only
+- [slides.pdf](slides.pdf): the presentation
+- [figures/](figures): the charts
 
-TOOLS
+## Run it
 
-- Python Pandas, Numpy, and re for data processing.
-- Python packages for natural language processing (NLTK, spaCy, gensim, scikit-learn, PyPI, pyLDAvis etc.)
-- Plotly and WordCloud for data visualization.
-- Tableau and Keynote for creating interactive visualizations and presentations.
+```bash
+pip install -r requirements.txt
+python get_data.py                  # 14 MB into data/, about a minute
+jupyter nbconvert --to notebook --execute --inplace analysis.ipynb
+```
 
-COMMUNICATION
+Data: [El Recodo](https://www.el-recodo.com) and [Todo Tango](https://www.todotango.com), as scraped and shared by
+[gefero](https://github.com/gefero/tango_scrap); lunfardo words and their meanings from
+[Wiktionary](https://es.wiktionary.org/wiki/Categor%C3%ADa:ES:Lunfardo), CC BY-SA 4.0. The lyrics belong to their
+authors.
 
-5-minute live video presentation with visualization and interactive Tableau dashboard at: https://public.tableau.com/views/tango/Dashboard1
+## Metis projects
 
-![Argentinian Tango Lyrics: Sentiment & Topics NLP](files/cover.jpg)
+Seven projects from the Metis Data Science and Machine Learning Bootcamp, 2022:
 
-
+1. [MTA advertising](https://github.com/Krystkowiakk/Top-10-Stations-for-MTA-Advertising): exploratory data analysis
+2. [IMDb TV ratings](https://github.com/Krystkowiakk/IMDB-TV-Rating-Predictor): regression
+3. [Board game market](https://github.com/Krystkowiakk/Board-Games-Design-Accelerator): business analysis and dashboards
+4. [Heart disease classification](https://github.com/Krystkowiakk/Heart-Disease-Patients-Classification): classification
+5. **Tango lyrics NLP**: natural language processing
+6. [Plastic or glass](https://github.com/Krystkowiakk/Plastic-or-Glass---Image-Classification-with-Deep-Learning): deep learning
+7. [Heart disease web app](https://github.com/Krystkowiakk/Heart-Disease-Patients-Classification-with-a-Web-App): data engineering and a web app

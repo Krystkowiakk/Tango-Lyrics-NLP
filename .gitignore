@@ -1,0 +1,6 @@
+# Data the scripts download; each project's README says where it comes from
+data/
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.DS_Store
