@@ -2,10 +2,11 @@
 
 ![A cartoon tango orchestra with a singer in a red dress](cover.jpg)
 
-**A multilingual language model reads 3,989 dated tangos, valses and milongas and groups them into 16 topics in
-four families. Since 1960, tango sings less of sorrow and more of Buenos Aires, of the open sky and of tango itself.
-The radio ban of 1943–1949 left a fingerprint: in the songs of its first years, vos fell by two-thirds and lunfardo,
-the slang of Buenos Aires, almost vanished. Some singers stand out more than any orchestra: compared with recordings
+**A multilingual language model reads 3,989 dated tango songs (tangos, valses, which are tango waltzes, and
+milongas, a faster tango rhythm) and groups them into 16 topics in four families. Since 1960, tango sings less of
+sorrow and more of Buenos Aires, of the open sky and of tango itself. A ban on slang on Argentine radio, 1943–1949,
+left a fingerprint: in the songs of its first years, vos, the Buenos Aires word for "you", fell by two-thirds, and
+lunfardo, the slang of Buenos Aires, already rare since the mid-1930s, almost vanished. Some singers stand out more than any orchestra: compared with recordings
 of the same years, Echagüe sang 30 more songs in 100 about street life, and Morán 33 more about heartbreak.**
 
 Metis project 5 of 7 · natural language processing · sentence embeddings (multilingual-e5-large-instruct),
@@ -22,13 +23,30 @@ musicians and listeners who want to know the songs behind the dance. Three quest
    1940s, to the tangos written up to 2016?
 3. What did the singers of the orchestras still played at milongas sing about, and how do lyricists differ?
 
+## Tango in brief
+
+- **Tango** is the music and dance of Buenos Aires (Argentina) and Montevideo (Uruguay), born around 1900. Its first
+  songs were light verses; from 1917 a tango song tells a story, usually in the first person, usually by a man.
+- It has three rhythms: the **tango** itself; the **vals**, a tango waltz in three beats; and the **milonga**, a
+  faster, playful dance in two beats. A milonga is also a social dance evening.
+- In the **golden age**, about 1935 to 1955, dance orchestras known by their leader's name (D'Arienzo, Troilo, Di
+  Sarli and others) recorded with a few singers each. Their recordings are what tango DJs still play at milongas, in
+  **tandas**, sets of three or four songs.
+- **Lunfardo** is the slang of Buenos Aires, born among immigrants and the urban poor, with many words from Italian:
+  mina (woman), laburo (work), bacán (rich man), gil (fool).
+- **Vos** is the Buenos Aires word for "you" (vos sos, "you are"), where most Spanish says **tú** (tú eres).
+- Other words that recur: **barrio** (neighbourhood), **arrabal** (the poor outskirts), **porteño** (from Buenos
+  Aires, the port city), **bandoneón** (the button accordion of tango).
+
+The charts give every Spanish word they show an English meaning, and mark lunfardo words with an asterisk.
+
 ## Data and method
 
 | | |
 |---|---|
 | Data | El Recodo, a tango discography: a scrape of 13,300 recording pages, with the orchestra, singer, lyricist, date and, for 6,811 of them, the lyrics. Todo Tango, a tango encyclopedia: 4,909 tangos, valses and milongas with lyrics, the lyricist and often the year. Both shared on GitHub by gefero in 2019. Lunfardo words from the Spanish Wiktionary |
 | Songs | recordings with the same lyrics are one song; a Todo Tango song with the same title and genre and at least 30% of the same words is the same song. A song's year is the earliest of its Todo Tango year and its first recording with a singer. Songs without a year are left out: 3,989 remain, 2,866 from El Recodo and 1,123 that only Todo Tango has |
-| One way of writing | Todo Tango writes lyrics in lower case and without accents, El Recodo doesn't, and nearly all modern songs come from Todo Tango. So every song is put in one form (lower case, no accents or punctuation, a verse per line) before the model reads it, so that it can't tell modern songs by their spelling. Labels such as "estribillo" and notes about prizes are removed |
+| One way of writing | Todo Tango writes lyrics in lower case and without accents, El Recodo doesn't, and nearly all modern songs come from Todo Tango. So every song is put in one form (lower case, no accents or punctuation, a verse per line) before the model reads it, so that it can't tell modern songs by their spelling. Labels such as "estribillo" (chorus) and notes about prizes are removed |
 | Embeddings | multilingual-e5-large-instruct, an open model that reads Spanish, with the instruction "Identify the main theme of these tango song lyrics": 1,024 numbers per song, close for songs with close meanings |
 | Topics | PCA to 50 dimensions, then k-means, which puts each song in the group with the nearest centre. The number of topics is chosen by stability: from 14 to 30, the grouping is repeated from five other random starts and on ten samples of 80% of the songs, and 16 topics agree best with themselves (adjusted Rand index 0.59). Each topic is named from its typical songs and its distinctive words, by the weighted log-odds ratio of Monroe, Colaresi and Quinn (2008); topics are grouped into families by the closeness of their centres |
 | Ways of speaking | lunfardo words per 1,000 words, and whether a song uses vos (vos, sos, tenés…) or tú (ti, contigo, eres, tienes…), counted on their own |
@@ -45,15 +63,18 @@ musicians and listeners who want to know the songs behind the dance. Three quest
 
 ![What modern tango sings about more and less](figures/classic-modern.png)
 
-- **Modern tango turned from sorrow to the city.** From 1960 on, the topic sorrow and tears falls from 11% of the
-  songs to 3%, and hurt and forgiveness from 11% to 5%. Buenos Aires and its barrios grows from 3% to 10%, sky, sea
-  and roads from 5% to 11%, hard times and street wisdom from 4% to 9%, and songs about the tango itself from 6% to
-  9%. Songs that name Buenos Aires itself grow from 1–4% to about 10%.
+![The four families of topics, period by period](figures/families-over-time.png)
+
+- **Modern tango turned from sorrow to the city.** Heartbreak and loss peak in the 1940s, at 39% of the songs, and
+  fall to 15% from 2000 on, while tango, the city and beyond grows to 53%. From 1960 on, the topic sorrow and tears
+  falls from 11% of the songs to 3%, and hurt and forgiveness from 11% to 5%. Buenos Aires and its barrios grows from
+  3% to 10%, sky, sea and roads from 5% to 11%, hard times and street wisdom from 4% to 9%, and songs about the tango
+  itself from 6% to 9%. Songs that name Buenos Aires itself grow from 1–4% to about 10%.
 
 ![Lunfardo and vos in new songs, year by year, with the radio ban of 1943–1949](figures/censorship.png)
 
 - **The censors' fingerprint.** After the coup of June 1943, radio banned lunfardo, allusions to drink and, by Todo
-  Tango's account, voseo
+  Tango's account, voseo (saying vos)
   ([Manus](https://www.todotango.com/english/history/chronicle/169/Cambalache-%C2%ABand-in-2000-too%C2%BB-Cambalache-and-the-censored-lyrics/));
   the ban was lifted after tango authors led by Homero Manzi met President Perón on 25 March 1949
   ([Belmaña](https://www.todotango.com/english/history/chronicle/123/Los-mareados-Los-mareados/)). Vos is in 23% of the songs of 1938–1942 and in 8% of those of 1943–1945, and lunfardo
@@ -63,29 +84,33 @@ musicians and listeners who want to know the songs behind the dance. Three quest
 
 ![Eight groups of words, period by period](figures/word-groups.png)
 
-- **Small words, big changes.** Champagne is in 7% of the songs up to 1929 and in under 2% from the 1930s on; the
-  mother is in 14% of the songs up to 1929 and in 3% of those from 2000 on; the knife falls from 4% to 1%. Rain,
-  drizzle and fog grow from 1% to 12%, grey from 2% to 10%, the moon from 5% to 12%, and the word tango itself from
-  14% to 24%.
-- **Each genre speaks its own way.** Valses say tú (36% of them) far more than vos (9%), and nearly half of them are
-  love songs. Tangos and milongas say vos (27% and 21%) more than tú (13% and 4%), and milongas sing mostly of the
-  dance, the city and street life. Street life is told in lunfardo: 6.5 words per 1,000 in that family, against 0.4
-  in the love and tenderness family.
+![Words each period uses clearly more often than the others](figures/period-words.png)
+
+- **Small words, big changes.** Each period has its own words: the cabaret and its lunfardo up to 1929; grey,
+  shadow and farewell in the 1940s; memory, skin and embrace from 2000 on. Champagne is in 7% of the songs up to 1929
+  and in under 2% from the 1930s on; the mother is in 14% of the songs up to 1929 and in 3% of those from 2000 on; the
+  knife falls from 4% to 1%. Rain, drizzle and fog grow from 1% to 12%, grey from 2% to 10%, the moon from 5% to 12%,
+  and the word tango itself from 14% to 24%.
+- **Each genre speaks its own way.** Valses say tú, the "you" of most Spanish (36% of them), far more than vos, the
+  Buenos Aires "you" (9%), and nearly half of the valses are love songs. Tangos and milongas say vos (27% and 21%)
+  more than tú (13% and 4%), and milongas sing mostly of the dance, the city and street life. Street life is told in
+  lunfardo: 6.5 words per 1,000 in that family, against 0.4 in the love and tenderness family.
 
 ![How each singer's songs differ from recordings of the same years](figures/singers.png)
 
-- **Some singers stand out more than any orchestra.** Compared with recordings of the same years, Echagüe's songs
-  have 30 more songs in 100 about street life, Bustos's 23 and Julio Sosa's 16; Morán's have 33 more about
-  heartbreak. No orchestra's gap passes 14: Troilo's and D'Agostino's singers sang 13 to 14 more songs in 100 about
+- **Some singers stand out more than any orchestra.** Of every 100 recordings by Echagüe, 30 more are about street
+  life than in other recordings of the same years; Bustos has 23 more and Julio Sosa 16. Morán sang 33 more songs in
+  100 about heartbreak. No orchestra's gap passes 14: Troilo's and D'Agostino's singers sang 13 to 14 more songs in 100 about
   tango and the city, and Enrique Rodríguez's 12 more about street life. Julio Sosa, Echagüe and Fiorentino sang more
   lunfardo than their years would give. Iriarte sang none, but his years, under the ban, would give only 0.5 words
   per 1,000.
 
 ![Who writes about the same things](figures/lyricists.png)
 
-- **Lyricists form groups by subject.** The street writers (Celedonio Flores, Manuel Romero, Enrique Dizeo), the
-  romantic writers (José María Contursi, Carlos Bahr, Luis Rubistein) and the modern writers (Horacio Ferrer, Marta
-  Pizzo, Nelson Pilosof) each write about the same things. Judging by first names, women wrote under 2% of the songs
+- **Lyricists form groups by subject.** A lyricist writes a song's words, and the tree joins those who write about
+  similar things. The street writers (Celedonio Flores, Manuel Romero, Enrique Dizeo) form one group, the romantic
+  writers (José María Contursi, Carlos Bahr, Luis Rubistein) another, and a third joins the poets of the 1940s,
+  Homero Manzi and Cátulo Castillo, with the modern writers (Horacio Ferrer, Marta Pizzo, Nelson Pilosof). Judging by first names, women wrote under 2% of the songs
   up to 1959 and 136 of the 298 songs from 2000 on, 61 of them by Marta Pizzo.
 
 ![Well-known classics that read as modern, and modern songs in the old style](figures/ahead-of-time.png)
