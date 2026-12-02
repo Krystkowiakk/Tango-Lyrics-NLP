@@ -25,10 +25,10 @@ The short version is in the [slides](slides.pdf); every number comes from the [n
 | | |
 |---|---|
 | Three rhythms | Tango has three: the tango itself, the **vals** (a tango waltz) and the **milonga** (older, lively, in two beats) |
-| Golden age | About 1935–1955. Dance orchestras, named after their leaders, record with their own singers. Dancers name a record by both: Pugliese–Morán |
+| Golden age | About 1935–1955. Dance orchestras, named after their leaders, record with their own singers. Dancers name a record by both, orchestra then singer: D'Arienzo–Echagüe |
 | Lunfardo | The street slang of Buenos Aires, born among immigrants and the poor: mina (woman), bacán (rich man), gil (fool) |
 | Vos and tú | Two words for "you". **Vos** is everyday Buenos Aires speech. **Tú** is the "you" of school and poetry |
-| Three places | The cabaret: a nightclub with a tango band. The arrabal: the poor outskirts of the city. A barrio: a neighbourhood |
+| Three places | The cabaret: an expensive nightclub with a tango band, where women were paid to dance with the clients. The arrabal: the poor outskirts of the city. A barrio: a neighbourhood |
 | Three names | Gardel: tango's most famous singer, died 1935. D'Arienzo: the bandleader whose fast beat refilled the dance floors from 1935. Perón: Argentina's president, 1946–55 |
 
 ## The story in five acts
@@ -36,9 +36,9 @@ The short version is in the [slides](slides.pdf); every number comes from the [n
 | Act | Years | |
 |---|---|---|
 | 1 | to 1934 | **The cabaret and the arrabal.** 1917: Gardel records the first tango that tells a story. Songs of nightclubs and poor outskirts, in lunfardo |
-| 2 | 1935–1942 | **Lunfardo fades.** 1935: Gardel dies, and D'Arienzo's beat refills the dance floors. Lunfardo, fading since 1930, is rare, and radio now has rules against it. Heartbreak leads |
-| 3 | 1943–1949 | **Censors and poets.** 1943: after a military coup, censors enforce those rules: the ban. Vos, the everyday "you", almost disappears. Grey, rain and farewells arrive. 1949: the ban is called off |
-| 4 | after 1955 | **Buenos Aires, from the stage.** 1955: President Perón is overthrown, and the golden age ends as dancers leave tango for other music. New tangos are written for listening, and sing of the city |
+| 2 | 1935–1942 | **Lunfardo fades.** 1935: Gardel dies, and D'Arienzo's beat refills the dance floors. Lunfardo, fading since 1930, is rare, and radio now has rules for "correct" Spanish. Heartbreak leads |
+| 3 | 1943–1949 | **Censors and poets.** 1943: after a military coup, censors enforce those rules and ban lunfardo and vos, the everyday "you", from radio: the ban. Grey, rain and farewells arrive. 1949: the ban is lifted |
+| 4 | after 1955 | **Buenos Aires, for listeners.** 1955: President Perón is overthrown. Dancers gradually leave tango for other music, and the golden age ends. New tangos are written for listening, and sing of the city |
 | 5 | the records of 1935–59 | **On the dance floor.** Back to the records dancers still dance to: what each rhythm sings about, and what one orchestra recorded with each of its singers |
 
 ### What tango sings about
@@ -59,52 +59,60 @@ Heartbreak led the golden age; later, the city. Songs about heartbreak are 32 in
 
 ![Words that mark the songs up to 1934](figures/words-to-1934.png)
 
-To 1934, tango speaks lunfardo. One song in three uses at least one lunfardo word (328 are counted), and one in
+To 1934, tango speaks lunfardo. One song in three uses at least one lunfardo word, from a list of 328, and one in
 four is about street life: hard times, show-offs, the men and women of the cabaret.
 
-Lunfardo belongs to the street. It was born in the late nineteenth century among the poor, the immigrants and the
-underworld of Buenos Aires ([ASALE](https://www.asale.org/damer/lunfardo)); the cabaret, a luxury nightclub, is one
-of the places the songs go to. Of the songs that use lunfardo, 44 in 100 name the arrabal, the barrio or their
-characters, and 13 the cabaret or champagne.
+Lunfardo belongs to the street. It was born in the late nineteenth century among the poor and the immigrants of
+Buenos Aires. The policemen and criminologists who first wrote it down took it for thieves' slang, and the Spanish
+academies' dictionary of Americanisms still defines it so
+([Conde 2010](https://dialnet.unirioja.es/servlet/articulo?codigo=6069173);
+[ASALE](https://www.asale.org/damer/lunfardo)). The cabaret, an expensive nightclub, is one of the places the songs
+go to. Of the songs that use lunfardo, 44 in 100 name the arrabal, the barrio or their characters. Only 13 name the
+cabaret or champagne.
 
-The chart shows the words that most set these years apart. They tell one story, the girl from the arrabal kept by a
-rich man in the world of the cabaret: bacán and bacana (the rich man and woman), percanta (woman, lover), cotorro (a
-modest room), and the cabaret itself. Mano a mano (1923) uses three of these
-words: percanta, bacán and bacana.
+The chart shows the words that most set these years apart, each counted on its own. They tell one story, a girl
+from the arrabal kept by a rich man: bacán and bacana (the street's words for the rich man and woman), percanta
+(woman, lover), cotorro (a bachelor's room), and the cabaret itself. Mano a mano ("We're even", 1923) uses
+percanta, bacán and bacana.
 
 ### Act 2 · 1935–1942: lunfardo fades
 
 ![Songs that use lunfardo, year by year, 1925–1955](figures/lunfardo-by-year.png)
 
-By 1935, lunfardo has faded. One song in three uses it up to 1934, and one in ten in 1935–42; counted in words, it
-falls from 6.3 in every 1,000 to 1.4. Of all three-year windows from 1928 to 1958, the largest drop starts in 1934.
+Lunfardo fades from 1930, and by 1935 it is rare. One song in three uses it up to 1934, and one in ten in 1935–42;
+in words, it falls from 6.3 in every 1,000 to 1.4. Of all three-year windows from 1928 to 1958, the largest drop
+starts in 1934.
 
-Why did lunfardo fall before the ban? One reason: tango was reaching listeners beyond Buenos Aires, on radio and
-in sound films, and lyricists wrote to be understood there. Alfredo Le Pera, who wrote Gardel's film songs, tried to
-use "a language that would be understood by all the Spanish-speaking world"
+Why did lunfardo fall before the ban? The fall starts in 1930. One reason: radio and sound film were giving tango
+a much wider audience, and lyricists wrote for it. Alfredo Le Pera, who wrote Gardel's film songs, tried to use "a
+language that would be understood by all the Spanish-speaking world"
 ([Todo Tango](https://www.todotango.com/english/artists/biography/1012/Alfredo-Le-Pera/)).
 
-In 1933–35 radio also got rules against lunfardo: the radio regulation of 1933 (Decree 21.044) and its instructions to
-broadcasters of August 1935 banned "modismos que bastardeen el idioma", idioms that corrupt the language
+In 1933–35 radio also got rules for "correct" Spanish: the radio regulation of 1933 (Decree 21.044) and its
+instructions to broadcasters of August 1935 banned "modismos que bastardeen el idioma", idioms that corrupt the
+language, without naming lunfardo
 ([Página/12](https://www.pagina12.com.ar/diario/suplementos/radar/9-4990-2008-12-14.html);
 [Teseo](https://www.teseopress.com/tangoeinstituciones/chapter/el-tango-y-las-leyes-entre-el-olvido-y-la-reivindicacion/)).
-They were rarely enforced: the ban came eight years later, in 1943. Lunfardo stays rare through the ban and comes
-back after it, partly in older songs first recorded then.
+They were enforced only patchily before the ban of 1943. But the fall is steepest in 1934–35, just as they are
+written, so how much they weighed is not known. Lunfardo stays rare through the ban and comes back after it (27
+songs in 100 in 1950–55, 25 after 1980), partly in older songs first recorded then.
 
 Over the same years the cabaret and champagne fall from 8 songs in 100 to 2, and heartbreak rises from 32 to 40.
-Heartbreak you may know: Toda mi vida (1941), Gricel (1942).
+Heartbreak you may know: Toda mi vida ("All my life", 1941), Gricel (a woman's name, 1942).
 
 ### Act 3 · 1943–1949: censors and poets
 
 ![Songs that say vos or tú, 1930–1960](figures/vos-by-year.png)
 
 Under the ban, the everyday "you" almost disappears. After the coup of 4 June 1943, a military government
-enforced radio's rules. First it banned lunfardo words, with lists of the "correct" words to use instead; soon a
-language commission also banned vos
-([Manus](https://www.todotango.com/english/history/chronicle/169/Cambalache-%C2%ABand-in-2000-too%C2%BB-Cambalache-and-the-censored-lyrics/)).
-Songs that say vos fall from 23 in 100 (1938–42) to 8 (1943–45), and tú, the "you" of school and poetry, takes its
-place. The low point is 1944: of 153 songs, 2 say vos and none uses lunfardo. The ban
-ended on 25 March 1949, when President Perón called it off after meeting tango authors led by Homero Manzi
+enforced radio's rules. On 12 and 16 June the state post office, which supervised radio, sent the stations lists of
+banned words with the "correct" ones to use instead: lunfardo words, and at the end of the first list vos, to be
+replaced by tú ([Sued](https://ojs.aamusicologia.ar/index.php/ram/article/download/36/32/105);
+[Lindenboim](https://www.redalyc.org/journal/3794/379468122004/379468122004.pdf)).
+Songs that say vos fall from 24 in 100 in 1935–42 to 9 in 1943–49, and tú, the "you" of school and poetry, takes
+its place. The fall is sharpest at the start: 23 in 100 in 1938–42, 8 in 1943–45. The low point is 1944: of 153
+songs, 2 say vos and none uses lunfardo. The ban ended in practice on 25 March 1949, when President Perón gave his
+word to a delegation of tango authors, Homero Manzi among them
 ([Belmaña](https://www.todotango.com/english/history/chronicle/123/Los-mareados-Los-mareados/)). By 1950–52 vos is
 back, in 26 songs in 100.
 
@@ -119,19 +127,19 @@ title and the text, and so is vos. On 9 May 1951 Demare recorded it again, under
 
 ![Grey, rain and farewells, before, during and after the ban](figures/poets.png)
 
-In the years of the ban, grey, rain and farewells arrive. Songs that say grey: 3 in 100 in 1935–42, 11 in 1943–49, 4
-in 1950–55. Rain, drizzle and fog: 3, 9 and 5. Farewell (adiós): 10, 16 and 8. As street words leave the songs, a
-more literary vocabulary comes in: these are the years of the poets Homero Manzi, Enrique Cadícamo and Cátulo
-Castillo. Songs you may know: Garúa ("Drizzle", 1943, Cadícamo), Fuimos ("We were", 1945, Manzi), María (1945,
-Castillo).
+In the years of the ban, grey, rain and farewells arrive. Songs that say grey: 3 in 100 in 1935–42, 11 in 1943–49,
+4 in 1950–55. Rain, drizzle and fog: 3, 9 and 5. Farewell (adiós): 10, 16 and 8. With lunfardo and vos gone, a
+more literary vocabulary stands out: these are also the years of the poets Homero Manzi, Enrique Cadícamo and
+Cátulo Castillo. Songs you may know: Garúa ("Drizzle", 1943, Cadícamo), Fuimos ("We were", 1945, Manzi), María
+(1945, Castillo).
 
-### Act 4 · After 1955: Buenos Aires, from the stage
+### Act 4 · After 1955: Buenos Aires, for listeners
 
 ![The topics that changed after 1955](figures/classic-modern.png)
 
-After 1955, new tangos sing of Buenos Aires, for listeners. In 1955 President Perón was overthrown, and dancers
-left tango for other music. New tangos were written for the stage; when dancing came back in the 1980s, it was to
-the old records.
+After 1955, new tangos sing of Buenos Aires, for listeners. After President Perón was overthrown in 1955, dancers
+gradually left tango for rock and roll and other new music. New tangos were written for listening; when dancing
+came back from the late 1980s, it was to the old records.
 
 Songs about Buenos Aires and its barrios go from 3 in 100 up to 1955 to 8 after; sky, sea and roads from 5 to 9;
 songs about the tango itself from 5 to 9; sorrow and tears from 11 to 4. After 1980 the city is named in 9 songs in
@@ -146,16 +154,18 @@ too: women wrote under 2 songs in 100 up to 1955, and 31 in 100 after 1980. A so
 Tangos grieve, valses love, milongas sing the city. Dancers hear records, not songs, so this act counts the 3,384
 tangos, valses and milongas that the orchestras recorded with a singer from 1935 to 1959: a song recorded ten times
 counts ten times. Of every 100 tangos, 43 are about heartbreak. Of every 100 valses, 48 are love songs, and valses
-say tú, the "you" of school and poetry (37 in 100, against 7 for vos). Of every 100 milongas, 85 are about the city:
-53 about its tango and barrios, 32 about its street characters. Milongas almost never say tú (3 in 100).
+say tú, the "you" of school and poetry (37 in 100, against 7 for vos). Of every 100 milongas, 53 are about tango
+and the city and 32 about street life, 85 together. Milongas almost never say tú (3 in 100).
 
 ![D'Arienzo with each of his five main singers](figures/darienzo.png)
 
 Same orchestra, different singer, different songs. D'Arienzo had five singers with at least 25 tango recordings in
-these years. With Echagüe, 52 tangos in every 100 are street songs, most of them recorded in 1944–57; among all
-tango recordings of the same years, 14 are. With Bustos, 38. With Laborde, D'Arienzo recorded heartbreak: 58 in 100,
-against 44. Mauré shows no clear leaning. The bandleader chose the songs for each voice, so the numbers show who
-recorded what, not who chose. To hear: Echagüe in Cambalache, Laborde in Con alma de tango, Bustos in Muñeca brava.
+these years. The stripe behind the bars is the usual share: the one among all tango recordings of the same years.
+With Echagüe, 52 tangos in every 100 are street-life songs, where the usual is 14. With Bustos, 38; with Valdez,
+2. With Laborde, D'Arienzo recorded heartbreak: 58 in 100, where the usual is 44. Mauré shows no clear leaning.
+The bandleader chose the songs for each voice, so the numbers show who recorded what, not who chose. To hear:
+Echagüe in Cambalache ("Junk shop"), Laborde in Con alma de tango ("With a tango soul"), Bustos in Muñeca brava
+("Wild doll").
 
 ![What each orchestra–singer pair sang about, against tango recordings of the same years](figures/pairs.png)
 
@@ -210,8 +220,8 @@ against
 - **Words as published, not as sung.** El Recodo gives each title one text, the full published lyric, so a line
   changed for the censors is invisible unless the title changed too, and before about 1940 singers often sang only
   the refrain.
-- **Years are first known years.** Often the first recording, so a song held back during the ban can look younger
-  than it is.
+- **Years are first known years.** Often the first recording, so a song held back during the ban can be dated later
+  than it was written.
 - **The newest songs are a small, chosen sample.** After 1980 nearly all come from Todo Tango, and a few writers
   dominate them; the intervals resample whole lyricists for that reason.
 - **Who recorded, not who chose.** The numbers show what each singer recorded. The bandleader picked the songs.
