@@ -35,11 +35,11 @@ The short version is in the [slides](slides.pdf); every number comes from the [n
 
 | Act | Years | |
 |---|---|---|
-| 1 | to 1934 | **The cabaret and the arrabal.** 1917: Gardel records the first tango that tells a story. Songs of nightclubs and poor outskirts, in lunfardo |
+| 1 | to 1934 | **The cabaret and the arrabal.** 1917: Gardel records Mi noche triste, counted as the first tango that tells a story. Songs of nightclubs and poor outskirts, in lunfardo |
 | 2 | 1935–1942 | **Lunfardo fades.** 1935: Gardel dies, and D'Arienzo's beat refills the dance floors. Lunfardo, fading since 1930, is rare, and radio now has rules for "correct" Spanish. Heartbreak leads |
-| 3 | 1943–1949 | **Censors and poets.** 1943: after a military coup, censors enforce those rules and ban lunfardo and vos, the everyday "you", from radio: the ban. Grey, rain and farewells arrive. 1949: the ban is lifted |
+| 3 | 1943–1949 | **Censors and poets.** 1943: after a military coup, censors enforce those rules: lunfardo and vos, the everyday "you", are banned from radio. Grey, rain and farewells arrive. 1949: the ban is lifted |
 | 4 | after 1955 | **Buenos Aires, for listeners.** 1955: President Perón is overthrown. Dancers gradually leave tango for other music, and the golden age ends. New tangos are written for listening, and sing of the city |
-| 5 | the records of 1935–59 | **On the dance floor.** Back to the records dancers still dance to: what each rhythm sings about, and what one orchestra recorded with each of its singers |
+| 5 | the records of 1935–59 | **On the dance floor.** Back to the records dancers still dance to: what each rhythm sings about, what one orchestra recorded with each of its singers, and who sang in lunfardo |
 
 ### What tango sings about
 
@@ -66,9 +66,9 @@ Lunfardo belongs to the street. It was born in the late nineteenth century among
 Buenos Aires. The policemen and criminologists who first wrote it down took it for thieves' slang, and the Spanish
 academies' dictionary of Americanisms still defines it so
 ([Conde 2010](https://dialnet.unirioja.es/servlet/articulo?codigo=6069173);
-[ASALE](https://www.asale.org/damer/lunfardo)). The cabaret, an expensive nightclub, is one of the places the songs
-go to. Of the songs that use lunfardo, 44 in 100 name the arrabal, the barrio or their characters. Only 13 name the
-cabaret or champagne.
+[ASALE](https://www.asale.org/damer/lunfardo)).
+The cabaret, an expensive nightclub, is one of the places the songs go to. Of the songs that use lunfardo, 44 in
+100 name the arrabal, the barrio or their street toughs. Only 13 name the cabaret or champagne.
 
 The chart shows the words that most set these years apart, each counted on its own. They tell one story, a girl
 from the arrabal kept by a rich man: bacán and bacana (the street's words for the rich man and woman), percanta
@@ -176,12 +176,28 @@ same years. 14 pairs have a gap beyond chance, where chance alone would give abo
 correction for all 116 comparisons (Benjamini–Hochberg, 5%), among them Pugliese with Morán on heartbreak (+35, as
 in Sin palabras) and Canaro with Arenas on tango and the city (+23).
 
-![How much lunfardo each pair's songs use, against the recordings of the same years](figures/lunfardo-by-pair.png)
+![The pairs that stand out for lunfardo](figures/lunfardo-singers.png)
 
-D'Arienzo with Echagüe uses more than twice the lunfardo of the tango recordings of the same years (7.1 words per
-1,000 against 3.0), and so does Tanturi with Castillo (4.8 against 2.1). Pugliese with Morán uses much less (0.9
-against
-3.9).
+**Who sang in lunfardo.** Echagüe and Alberto Castillo sang the most. Of every 100 tangos D'Arienzo recorded with
+Echagüe, 42 use lunfardo, where the usual in the same years is 18; Tanturi with Castillo, 43 against 14. At the
+other end, Di Sarli with Serpa recorded none in 25 tangos, Pugliese with Morán 7 in 100 against 22, and D'Arienzo
+with Valdez 5 against 17: the same orchestra at both ends. Only these six of the 29 pairs fall outside the chance
+range. Counted in words, D'Arienzo with Echagüe uses 7.1 lunfardo words per 1,000 against 3.0; the notebook has
+all 29 pairs both ways. To hear: Echagüe in Cartón junao (roughly "a sucker everyone sees through"), a lunfardo
+title recorded in 1947 (the ban did not reach every record); Alberto Castillo in Que me quiten lo bailao ("No one
+can take away what I've danced", 1943).
+
+### The story in five hits
+
+You can hear the story in five songs you may know. Single words only: the lyrics themselves are copyrighted.
+
+| Act | Hit | What it says | Listen for |
+|---|---|---|---|
+| 1 | **Mi noche triste** ("My sad night", 1917, words by Pascual Contursi) | Alone in the room they shared, a man talks to the woman who left him | percanta (his lover), cotorro and bulín (his room); vos |
+| 2 | **El día que me quieras** ("The day you love me", 1935, words by Alfredo Le Pera), a song from a Gardel film | A man dreams of the day she will love him | tú; not one word of lunfardo |
+| 3 | **Garúa** ("Drizzle", 1943, words by Enrique Cadícamo) | A man walks alone through a cold, wet night, unable to forget | garúa (drizzle), sombra (shadow); no lunfardo, no vos |
+| 4 | **Balada para un loco** ("Ballad for a madman", 1969, words by Horacio Ferrer) | A "madman" invites a woman to roam Buenos Aires with him | the city's name, the avenue Callao; vos, back again |
+| 5 | **La cumparsita** (words of 1924 by Pascual Contursi and Enrique Maroni) | An abandoned man remembers. The dance floor never let it go: 62 recordings in the data, 15 of them with a singer, and by custom the last tango of the night | Act 1's words: percanta, cotorro |
 
 ## Data and method
 
